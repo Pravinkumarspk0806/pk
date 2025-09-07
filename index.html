@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FoodieExpress</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🍔 FoodieExpress</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#menu-section">Menu</a>
+      <a href="#cart-section">Cart</a>
+      <a href="#contact-section">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Delicious Food Delivered To Your Doorstep</h2>
+    <p>Fresh, Fast & Flavourful , Explore Now!</p></h2>
+    <button onclick="document.getElementById('menu-section').scrollIntoView({behavior: 'smooth'})">
+      View Menu
+    </button>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu-section" class="menu">
+    <h2>Our Menu</h2>
+    <div class="card-container">
+
+      <!-- Item 1 -->
+      <div class="card">
+        <img src="/home/pravinkumar/Documents/food delivery app/images/download.jpeg" alt="Burger" />
+        <h3>Cheese Burger</h3>
+        <p>$8.99</p>
+        <button onclick="addToCart('Cheese Burger')">Order</button>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="card">
+        <img src="/home/pravinkumar/Documents/food delivery app/images/p.jpeg" alt="Pizza" />
+        <h3>Margherita Pizza</h3>
+        <p>$12.50</p>
+        <button onclick="addToCart('Margherita Pizza')">Order</button>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="card">
+        <img src="/home/pravinkumar/Documents/food delivery app/images/i.jpeg" alt="Pasta" />
+        <h3>Italian Pasta</h3>
+        <p>$10.00</p>
+        <button onclick="addToCart('Italian Pasta')">Order</button>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="card">
+        <img src="/home/pravinkumar/Documents/food delivery app/images/pla.jpeg" alt="Sushi" />
+        <h3>Sushi Platter</h3>
+        <p>$15.99</p>
+        <button onclick="addToCart('Sushi Platter')">Order</button>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="card">
+        <img src="/home/pravinkumar/Documents/food delivery app/images/s.jpeg" alt="Salad" />
+        <h3>Healthy Salad</h3>
+        <p>$7.50</p>
+        <button onclick="addToCart('Healthy Salad')">Order</button>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="card">
+        <img src="/home/pravinkumar/Documents/food delivery app/images/t.jpeg" alt="Tacos" />
+        <h3>Mexican Tacos</h3>
+        <p>$9.75</p>
+        <button onclick="addToCart('Mexican Tacos')">Order</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart -->
+  <section id="cart-section" class="cart-section">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <h3 id="total">Total: $0.00</h3>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact-section" class="contact-section">
+    <h2>Contact Us</h2>
+    <p>📞 Phone: <a href="tel:+1234567890">+1 234-567-890</a></p>
+    <p>📧 Email: <a href="mailto:hello@foodieexpress.com">hello@foodieexpress.com</a></p>
+    <p>📍 Address: 123 Food Street, Tasty City, FL 45678</p>
+
+    <div class="socials">
+      <a href="https://facebook.com" target="_blank">Facebook</a> |
+      <a href="https://instagram.com" target="_blank">Instagram</a> |
+      <a href="https://twitter.com" target="_blank">Twitter</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 FoodieExpress. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
